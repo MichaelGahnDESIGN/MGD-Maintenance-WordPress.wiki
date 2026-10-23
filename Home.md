@@ -30,3 +30,5 @@ Das Speichern allein verändert die öffentliche Ausgabe nicht. Die Veröffentli
 WordPress ab 6.5, PHP ab 8.1 und ein Konto mit `manage_options` sind erforderlich. Updates benötigen zusätzlich `update_plugins`. Die Oberfläche ist deutsch. Netzwerkaktivierung wird abgewiesen; Multisite ist je Website einzurichten und in einer passenden Testumgebung abzunehmen.
 
 Das Plugin ist öffentlich verfügbar, aber nicht pauschal für jede Hosting-, Cache- oder Theme-Kombination abgenommen. Direkte Dateien und Serverdienste benötigen eigene Schutzmaßnahmen. Ein Wartungsmodus ersetzt keine Firewall.
+
+- [Neue Plugin-Kollektion: Bedienung, Datenquelle und Sicherheit](Plugin-Kollektion)
